@@ -1,0 +1,15 @@
+{
+  "name": "faithful-creative-portfolio",
+  "version": "1.0.0",
+  "description": "Selected work, services and contact paths presented with a direct editorial layout.",
+  "private": false,
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "python": ">=3.9"
+  }
+}
